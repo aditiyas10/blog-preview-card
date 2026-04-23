@@ -40,8 +40,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: https://www.frontendmentor.io/solutions/your-solution
-- Live Site URL: https://your-live-site-url.com
+- Solution URL: https://www.frontendmentor.io/solutions/blog-preview-card-solution-ev6bMLL5gU
+- Live Site URL: https://aditiyas10.github.io/blog-preview-card/
 
 ---
 
